@@ -65,13 +65,13 @@ This framework provides a complete solution for training PyTorch neural networks
 **For Mac:**
 ```bash
 cd "PyTorch Training Framework"
-zsh setup/setup.sh
+source setup/setup.sh
 ```
 
 **For Linux:**
 ```bash
 cd "PyTorch Training Framework"
-bash setup/setup.sh
+ source setup/setup.sh
 ```
 
 **For Windows:**

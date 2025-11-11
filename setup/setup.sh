@@ -82,12 +82,28 @@ echo ""
 echo "Virtual environment: $PROJECT_DIR/venv"
 echo "Directories created: configs, generations, logs, models"
 echo ""
-echo "To activate the virtual environment in the future, run:"
-echo "  source venv/bin/activate"
-echo ""
-echo "To deactivate, run:"
-echo "  deactivate"
-echo ""
+
+# Check if script was sourced or executed
+if [[ "${BASH_SOURCE[0]}" == "${0}" ]]; then
+    # Script was executed (not sourced)
+    echo "⚠️  NOTE: This script was executed, so the virtual environment"
+    echo "   activation only applies within the script's execution."
+    echo ""
+    echo "   To activate the virtual environment in your current shell, run:"
+    echo "     source venv/bin/activate"
+    echo ""
+    echo "   OR, next time, source this script instead of executing it:"
+    echo "     source setup/setup.sh"
+    echo ""
+else
+    # Script was sourced
+    echo "✓ Virtual environment is now active in your current shell!"
+    echo ""
+    echo "   To deactivate later, run:"
+    echo "     deactivate"
+    echo ""
+fi
+
 echo "You can now start using the framework!"
 echo "Example: python run_train.py example_configs/config_example.json"
 echo ""

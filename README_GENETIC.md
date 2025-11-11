@@ -72,12 +72,12 @@ Before using the genetic algorithm, make sure you have completed the setup:
 
 **For Mac:**
 ```bash
-zsh setup/setup.sh
+source setup/setup.sh
 ```
 
 **For Linux:**
 ```bash
-bash setup/setup.sh
+source setup/setup.sh
 ```
 
 **For Windows:**
