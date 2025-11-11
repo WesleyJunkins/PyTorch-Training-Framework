@@ -60,6 +60,39 @@ This framework provides a complete solution for training PyTorch neural networks
 
 ### Installation
 
+#### Option 1: Automated Setup (Recommended)
+
+**For Mac:**
+```bash
+cd "PyTorch Training Framework"
+zsh setup/setup.sh
+```
+
+**For Linux:**
+```bash
+cd "PyTorch Training Framework"
+bash setup/setup.sh
+```
+
+**For Windows:**
+```cmd
+cd "PyTorch Training Framework"
+setup\setup.bat
+```
+
+The setup script will:
+- Create a virtual environment (`venv`)
+- Activate the virtual environment (for the current session)
+- Install all dependencies from `requirements.txt`
+- Create necessary directories (`configs`, `generations`, `logs`, `models`)
+
+**Note:** After running the setup script, the virtual environment will be activated in that terminal session. For future sessions, you'll need to activate it manually:
+```bash
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+
+#### Option 2: Manual Setup
+
 1. **Clone or download this repository**
 
 2. **Create a virtual environment** (recommended):
@@ -71,6 +104,15 @@ This framework provides a complete solution for training PyTorch neural networks
 3. **Install dependencies**:
    ```bash
    pip install -r requirements.txt
+   ```
+
+4. **Create necessary directories**:
+   ```bash
+   mkdir -p configs generations logs models
+   ```
+   On Windows:
+   ```cmd
+   mkdir configs generations logs models
    ```
 
 ### Run Your First Training
@@ -396,20 +438,25 @@ Training Framework/
 ├── train.py                 # Core training module with all architectures
 ├── run_train.py             # JSON configuration runner
 ├── genetic_algorithm.py     # Genetic algorithm extension
-├── requirements.txt         # Python dependencies
+├── requirements.txt        # Python dependencies
 ├── README.md                # This file (general overview)
 ├── README_CONFIG.md         # Detailed JSON configuration guide
 ├── README_GENETIC.md        # Genetic algorithm documentation
+├── setup/                   # Setup scripts and requirements
+│   ├── setup.sh             # Setup script for Mac/Linux
+│   ├── setup.bat            # Setup script for Windows
+│   └── requirements.txt     # Dependencies (copy of main requirements.txt)
 ├── example_configs/         # Example configuration files
 │   ├── config_example.json
 │   ├── config_numpy_data.json
 │   ├── config_csv_data.json
 │   ├── config_lstm.json
 │   └── config_genetic.json
-├── configs/                 # Your custom configuration files (create this)
-├── models/                  # Saved model checkpoints (auto-created)
-├── logs/                    # Training logs (auto-created)
-└── generations/             # Genetic algorithm generation data (auto-created)
+├── configs/                # Your custom configuration files (auto-created by setup)
+├── models/                  # Saved model checkpoints (auto-created by setup)
+├── logs/                    # Training logs (auto-created by setup)
+├── generations/             # Genetic algorithm generation data (auto-created by setup)
+└── venv/                    # Virtual environment (created by setup script)
 ```
 
 ## Documentation

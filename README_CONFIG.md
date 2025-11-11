@@ -4,6 +4,7 @@ This comprehensive guide explains how to use JSON configuration files to run tra
 
 ## Table of Contents
 
+- [Setup](#setup)
 - [Quick Start](#quick-start)
 - [JSON Configuration Structure](#json-configuration-structure)
 - [Complete Configuration Reference](#complete-configuration-reference)
@@ -15,10 +16,37 @@ This comprehensive guide explains how to use JSON configuration files to run tra
 - [Best Practices](#best-practices)
 - [Troubleshooting](#troubleshooting)
 
+## Setup
+
+Before using the framework, make sure you have completed the setup:
+
+**For Mac:**
+```bash
+zsh setup/setup.sh
+```
+
+**For Linux:**
+```bash
+bash setup/setup.sh
+```
+
+**For Windows:**
+```cmd
+setup\setup.bat
+```
+
+The setup script will create the virtual environment, install dependencies, and create necessary directories. See the main `README.md` for more details.
+
 ## Quick Start
 
-1. Create a JSON configuration file (see examples below)
-2. Run: `python run_train.py your_config.json`
+1. Make sure the virtual environment is activated:
+   ```bash
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+2. Create a JSON configuration file (see examples below)
+
+3. Run: `python run_train.py your_config.json`
 
 ### Minimal Example
 

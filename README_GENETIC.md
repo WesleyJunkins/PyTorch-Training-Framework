@@ -66,11 +66,38 @@ This approach is useful when:
 
 ## Quick Start
 
+### Setup
+
+Before using the genetic algorithm, make sure you have completed the setup:
+
+**For Mac:**
+```bash
+zsh setup/setup.sh
+```
+
+**For Linux:**
+```bash
+bash setup/setup.sh
+```
+
+**For Windows:**
+```cmd
+setup\setup.bat
+```
+
+The setup script will create the virtual environment, install dependencies, and create necessary directories. See the main `README.md` for more details.
+
 ### Basic Usage
 
-```bash
-python genetic_algorithm.py example_configs/config_genetic.json
-```
+1. Make sure the virtual environment is activated:
+   ```bash
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
+   ```
+
+2. Run the genetic algorithm:
+   ```bash
+   python genetic_algorithm.py example_configs/config_genetic.json
+   ```
 
 ### Minimal Configuration
 
