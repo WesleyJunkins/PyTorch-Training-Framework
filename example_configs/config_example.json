@@ -1,0 +1,112 @@
+{
+  "model": {
+    "name": "simple_regression_model",
+    "model_version": 1,
+    "algorithm": "SimpleNet",
+    "input_size": 1,
+    "hidden_sizes": [10, 10],
+    "output_size": 1,
+    "activation": "ReLU"
+  },
+  
+  "cnn": {
+    "input_channels": 1,
+    "output_channels": [32, 64],
+    "kernel_sizes": [3, 3],
+    "strides": [1, 1],
+    "padding": [1, 1],
+    "pool_kernel": 2,
+    "dropout": 0.0
+  },
+  
+  "rnn": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "bidirectional": false,
+    "dropout": 0.0,
+    "sequence_length": 10
+  },
+  
+  "transformer": {
+    "d_model": 512,
+    "nhead": 8,
+    "num_layers": 6,
+    "dim_feedforward": 2048,
+    "dropout": 0.1,
+    "max_seq_len": 100
+  },
+  
+  "training": {
+    "batch_size": 50,
+    "epochs": 50,
+    "learning_rate": 0.01,
+    "seed": 42,
+    "optimizer": "Adam",
+    "loss_function": "MSELoss",
+    "weight_decay": 0.0,
+    "momentum": 0.9,
+    "nesterov": false,
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "amsgrad": false,
+    "alpha": 0.99,
+    "centered": false,
+    "rho": 0.9,
+    "lr_decay": 0
+  },
+  
+  "metrics": {
+    "metrics": ["MAE", "R2"],
+    "threshold_value": 0.9,
+    "threshold_type": "max"
+  },
+  
+  "data": {
+    "train_test_split": 0.8,
+    "shuffle_data": true,
+    "normalize_data": false
+  },
+  
+  "data_loading": {
+    "type": "dummy",
+    "n_samples": 1000,
+    "X_path": null,
+    "y_path": null,
+    "csv_path": null,
+    "X_columns": [],
+    "y_column": null,
+    "custom_function": null
+  },
+  
+  "early_stopping": {
+    "enabled": false,
+    "patience": 10,
+    "metric": "loss",
+    "min_delta": 0.001
+  },
+  
+  "logging": {
+    "log_interval": 1,
+    "save_interval": 5,
+    "save_path": "models",
+    "log_path": "logs",
+    "log_file": null,
+    "log_level": "INFO",
+    "log_format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "log_date_format": "%Y-%m-%d %H:%M:%S",
+    "log_file_max_bytes": 10485760,
+    "log_file_backup_count": 10
+  },
+  
+  "device": {
+    "force_device": null
+  },
+  
+  "model_saving": {
+    "save_format": "pth",
+    "save_weights_only": false,
+    "load_weights_only": false,
+    "pickle_protocol": null
+  }
+}
+

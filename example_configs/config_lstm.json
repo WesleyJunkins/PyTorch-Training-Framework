@@ -1,0 +1,49 @@
+{
+  "model": {
+    "name": "lstm_sequence_model",
+    "model_version": 4,
+    "algorithm": "LSTM",
+    "input_size": 10,
+    "output_size": 1,
+    "activation": "Tanh"
+  },
+  
+  "rnn": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "bidirectional": true,
+    "dropout": 0.2,
+    "sequence_length": 20
+  },
+  
+  "training": {
+    "batch_size": 32,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "optimizer": "Adam",
+    "loss_function": "MSELoss"
+  },
+  
+  "data_loading": {
+    "type": "dummy",
+    "n_samples": 2000
+  },
+  
+  "data": {
+    "train_test_split": 0.8,
+    "shuffle_data": true,
+    "normalize_data": false
+  },
+  
+  "early_stopping": {
+    "enabled": true,
+    "patience": 10,
+    "metric": "loss"
+  },
+  
+  "metrics": {
+    "metrics": ["MAE", "R2"]
+  }
+}
+

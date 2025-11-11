@@ -1,0 +1,58 @@
+{
+  "model": {
+    "model_version": 1,
+    "name": "genetic_nn",
+    "algorithm": "SimpleNet",
+    "input_size": 1,
+    "hidden_sizes": [10, 5],
+    "output_size": 1,
+    "activation": "ReLU"
+  },
+  "training": {
+    "batch_size": 100,
+    "epochs": 10,
+    "learning_rate": 0.01,
+    "seed": 42,
+    "optimizer": "Adam",
+    "loss_function": "MSELoss"
+  },
+  "data_loading": {
+    "type": "dummy",
+    "n_samples": 1000
+  },
+  "data": {
+    "train_test_split": 0.8,
+    "shuffle_data": true,
+    "normalize_data": false
+  },
+  "metrics": {
+    "metrics": ["MAE", "R2"],
+    "threshold_value": 0.9,
+    "threshold_type": "max"
+  },
+  "logging": {
+    "log_interval": 10,
+    "save_interval": 10,
+    "save_path": "models",
+    "log_path": "logs",
+    "log_file": "genetic_algorithm.log",
+    "log_level": "INFO"
+  },
+  "genetic_algorithm": {
+    "population_size": 50,
+    "num_generations": 20,
+    "elite_count": 5,
+    "mutation_rate": 0.1,
+    "mutation_strength": 0.05,
+    "crossover_rate": 0.7,
+    "selection_method": "tournament",
+    "tournament_size": 5,
+    "fitness_metric": "R2",
+    "generation_save_path": "generations",
+    "save_best_n": 5,
+    "save_all": false,
+    "train_before_evaluation": false,
+    "training_epochs": 10
+  }
+}
+

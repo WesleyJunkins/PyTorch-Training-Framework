@@ -1,0 +1,51 @@
+{
+  "model": {
+    "name": "csv_data_model",
+    "model_version": 3,
+    "algorithm": "MLP",
+    "input_size": 5,
+    "hidden_sizes": [128, 64, 32],
+    "output_size": 1,
+    "activation": "GELU"
+  },
+  
+  "training": {
+    "batch_size": 64,
+    "epochs": 200,
+    "learning_rate": 0.01,
+    "seed": 123,
+    "optimizer": "AdamW",
+    "loss_function": "MSELoss",
+    "weight_decay": 0.01
+  },
+  
+  "data_loading": {
+    "type": "csv",
+    "csv_path": "data/dataset.csv",
+    "X_columns": ["feature1", "feature2", "feature3", "feature4", "feature5"],
+    "y_column": "target"
+  },
+  
+  "data": {
+    "train_test_split": 0.75,
+    "shuffle_data": true,
+    "normalize_data": true
+  },
+  
+  "early_stopping": {
+    "enabled": true,
+    "patience": 15,
+    "metric": "loss",
+    "min_delta": 0.0001
+  },
+  
+  "metrics": {
+    "metrics": ["MAE", "R2", "MSE"]
+  },
+  
+  "logging": {
+    "log_interval": 5,
+    "save_interval": 20
+  }
+}
+

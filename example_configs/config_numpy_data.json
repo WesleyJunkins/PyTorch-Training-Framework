@@ -1,0 +1,42 @@
+{
+  "model": {
+    "name": "numpy_data_model",
+    "model_version": 2,
+    "algorithm": "SimpleNet",
+    "input_size": 10,
+    "hidden_sizes": [64, 32],
+    "output_size": 1,
+    "activation": "ReLU"
+  },
+  
+  "training": {
+    "batch_size": 32,
+    "epochs": 100,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "optimizer": "Adam",
+    "loss_function": "MSELoss"
+  },
+  
+  "data_loading": {
+    "type": "numpy",
+    "X_path": "data/X_train.npy",
+    "y_path": "data/y_train.npy"
+  },
+  
+  "data": {
+    "train_test_split": 0.8,
+    "shuffle_data": true,
+    "normalize_data": true
+  },
+  
+  "metrics": {
+    "metrics": ["MAE", "R2", "RMSE"]
+  },
+  
+  "logging": {
+    "log_interval": 10,
+    "save_interval": 10
+  }
+}
+
