@@ -416,7 +416,7 @@ Training Framework/
 
 This project includes detailed documentation in separate README files:
 
-### 📖 README_CONFIG.md
+### README_CONFIG.md
 **When to read**: You want to understand JSON configuration in detail.
 
 **Covers**:
@@ -429,7 +429,7 @@ This project includes detailed documentation in separate README files:
 
 **Location**: `README_CONFIG.md`
 
-### 🧬 README_GENETIC.md
+### README_GENETIC.md
 **When to read**: You want to use the genetic algorithm extension.
 
 **Covers**:
@@ -443,7 +443,7 @@ This project includes detailed documentation in separate README files:
 
 **Location**: `README_GENETIC.md`
 
-### 📝 train.py
+### train.py
 **When to read**: You want to understand the core implementation or modify architectures.
 
 **Contains**:
@@ -726,7 +726,7 @@ This project is provided as-is for training and experimentation purposes.
 
 ---
 
-**Happy Training! 🚀**
+**Happy Training!**
 
 For questions or issues, refer to the detailed documentation in `README_CONFIG.md` and `README_GENETIC.md`.
 
